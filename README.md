@@ -1,4 +1,4 @@
-# 🎯 TechnoCon - Lakshya 2019: College Event Website
+# 🎯 TechnoCon - Lakshya: College Event Website
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -7,7 +7,7 @@
 ![Responsive](https://img.shields.io/badge/Responsive-Design-blue?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
-A professional, responsive event management website for TechnoCon - Lakshya 2019, a national-level technical mega-event hosted by MIT World Peace University, Pune. The website showcases 17+ technical and managerial competitions with comprehensive event information, registration portal, and sponsor details.
+A professional, responsive event management website for TechnoCon - Lakshya, a national-level technical mega-event hosted by MIT World Peace University, Pune. The website showcases 17+ technical and managerial competitions with comprehensive event information, registration portal, and sponsor details.
 
 **🌐 Live Demo:** [https://college-event-website-sigma.vercel.app](https://college-event-website-sigma.vercel.app)
 
